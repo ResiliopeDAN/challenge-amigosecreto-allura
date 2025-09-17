@@ -40,4 +40,10 @@ Al intentar registrar de forma vacía.
 2.  Ponlos todos juntos en una misma carpeta.
 3.  Haz doble clic en el archivo `index.html` y se abrirá en tu navegador.
 
-¡Y ya está! Listo para usar en tu próximo intercambio de regalos. 🎉
+Forma alternativa.
+1. Instalar el plugin de LiveServer en VisualStudioCode
+2. Una vez instalado darle anticlic al documento index.html y seleccionar la opción Abrir con OpenLiveServer.
+3. Se abrirá una ventana de navegador mostrando el contenido del archivo HTML junto con el estilo css y la funcionalidad de JavaScript del archivo app.js
+
+
+¡Y ya está! Esta pequeña aplicación esta lista para usarla y compartirla.
