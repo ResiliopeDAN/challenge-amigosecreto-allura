@@ -5,6 +5,21 @@
 let amigos = [];
 
 /**
+ * Permite obtener una copia inmutable de la lista de amigos.
+ * Útil para inspeccionar el estado interno sin modificarlo.
+ */
+function obtenerAmigos() {
+    return [...amigos];
+}
+
+/**
+ * Restablece la lista de amigos. Se usa principalmente en los test unitarios.
+ */
+function limpiarAmigos() {
+    amigos = [];
+}
+
+/**
  * Agrega un nuevo amigo a la lista tras validar la entrada.
  */
 function agregarAmigo() {
@@ -79,8 +94,23 @@ function actualizarListaVisual() {
  * (Opcional) Permite agregar amigos presionando la tecla "Enter".
  * Mejora la experiencia de usuario.
  */
-document.getElementById('amigo').addEventListener('keydown', function(event) {
-    if (event.key === 'Enter') {
-        agregarAmigo();
+if (typeof document !== 'undefined') {
+    const inputTeclado = document.getElementById('amigo');
+    if (inputTeclado && typeof inputTeclado.addEventListener === 'function') {
+        inputTeclado.addEventListener('keydown', function(event) {
+            if (event.key === 'Enter') {
+                agregarAmigo();
+            }
+        });
     }
-});
+}
+
+if (typeof module !== 'undefined') {
+    module.exports = {
+        agregarAmigo,
+        sortearAmigo,
+        actualizarListaVisual,
+        obtenerAmigos,
+        limpiarAmigos
+    };
+}

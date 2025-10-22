@@ -47,3 +47,13 @@ Forma alternativa.
 
 
 ¡Y ya está! Esta pequeña aplicación esta lista para usarla y compartirla.
+
+### Pruebas automatizadas
+
+Si quieres comprobar el comportamiento de la lógica desde la terminal, ahora puedes ejecutar los test unitarios incluidos en el proyecto. Solo necesitas [Node.js 18](https://nodejs.org/) o superior.
+
+```bash
+npm test
+```
+
+El comando utiliza el *test runner* nativo de Node (`node --test`) para verificar los flujos principales: adición de nombres, validaciones, actualización del DOM y sorteo del ganador.
