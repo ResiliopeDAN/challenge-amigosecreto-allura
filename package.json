@@ -1,0 +1,13 @@
+{
+  "name": "challenge-amigosecreto-allura",
+  "version": "1.0.0",
+  "description": "¡Hola! Hice esta pequeña página web para facilitar los sorteos del Amigo Secreto. Simplemente añades los nombres de tus amigos y la página elige uno al azar. ¡Fácil, rápido y sin trampas!",
+  "main": "app.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
